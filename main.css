@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: black;
+}
+#main{
+  /* display: flex; */
+  width: 400px;
+  height:630px;
+  border: 1px solid rgb(2, 61, 2);
+  border-radius: 30px;
+  background-color: rgb(6, 69, 6);
+  padding: 10px;
+}
+#name{
+  color: white;
+  text-shadow: 15px 5px 10px hsl(0, 0%, 4%),
+  5px -5px 10px white;
+  
+}
+
+#first{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+#Syb{
+  color: rgb(98, 111, 121);
+  background-color: rgb(182, 191, 199);
+  width:30px;
+  height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  padding:3px;
+  
+}
+#Syb:hover{
+  color: white;
+  background-color: rgb(96, 91, 91);
+}
+
+#second{
+  background-color: rgb(232, 227, 227);
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  /* padding: 10px; */
+}
+
+
+#head{ 
+
+  width: 150px;
+  height: 120px;
+  border-radius: 30px;
+  padding-left: 15px;
+  padding-top: 10px;
+
+} 
+ 
+#btn{
+  text-decoration-line: underline;
+  padding-right:25px;
+  padding-top: 125px;
+  text-align:end;
+  
+}
+#btn:hover{
+  color: rgb(18, 63, 212);
+  text-decoration-color: blue;
+  
+}
+
+#image{
+  width: 100px;
+  height: 150px;
+  padding: 10px;
+  border-radius: 20px;
+  transition: transform 0.6 ease;
+  box-shadow:2px 2px 5px green;
+
+
+}
+#image:hover{
+  transform: scale(1.1);
+  position: relative;
+  z-index: 10;
+}
+#third{
+  color: white;
+}
+#sto{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+#links{
+  text-decoration-line: underline;
+  text-decoration-color: white;
+}
+.brands{
+  display: inline-flex;
+  justify-content: space-between;
+  padding: 20px;
+  text-decoration-line: underline;
+}
+four{
+  display: inline-flex;
+  justify-content: space-between;
+   transition: transform 0.6 ease;
+
+}
+#four1{
+  width:150px;
+  height:250px;
+  border-radius: 50px;
+  border: 2px solid green(18, 14, 14);
+  padding: 10px;
+  float: left;
+}
+
+#five1{
+  width:150px;
+  height:250px;
+  border: 2px solid green(15, 12, 12);
+  border-radius: 50px;
+  padding: 10px;
+  float: right;
+}
+#five1:hover{
+  border: 2px solid rgb(26, 164, 26);
+  box-shadow: 5px 5px 10px green ;
+  transform: scale(1.2);
+  position: relative;
+  z-index: 10;
+  margin-top: 10px;
+}
+#four1:hover{
+  border: 2px solid rgb(26, 164, 26);
+   box-shadow: 5px 5px 10px green ;
+   transform: scale(1.2);
+  position: relative;
+  z-index: 10;
+  margin-top: 10px;
+}
+.brands:hover{
+  color: green;
+  text-decoration-color: rgb(12, 123, 43);
+}
+#links:hover{
+  color: green;
+   text-decoration-color: rgb(12, 123, 43);
+}
+
+
+
+
